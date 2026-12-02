@@ -6,10 +6,10 @@
 # catalog-version 0.1
 Name:		texlive-tkz-kiviat
 Version:	0.1
-Release:	12
+Release:	13
 Summary:	Draw Kiviat graphs
 Group:		Publishing
-URL:		https://www.ctan.org/tex-archive/macros/latex/contrib/tkz/tkz-kiviat
+URL:		https://ctan.org/pkg/tkz-kiviat
 License:	LPPL
 Source0:	http://mirrors.ctan.org/systems/texlive/tlnet/archive/tkz-kiviat.tar.xz
 Source1:	http://mirrors.ctan.org/systems/texlive/tlnet/archive/tkz-kiviat.doc.tar.xz
